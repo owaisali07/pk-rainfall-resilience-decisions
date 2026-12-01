@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the paper and this repository."
+title: "Code and data for: From Rainfall Records to Resilience Decisions: A 125-Year District Rainfall-Risk Index to Prioritise Climate-Adaptation Finance in Pakistan (1901–2025)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/owaisali07/pk-rainfall-resilience-decisions"
+authors:
+  - family-names: "Ali"
+    given-names: "Owais"
+    affiliation: "Department of Space Science, Institute of Space Technology, Islamabad, Pakistan"
+    orcid: "https://orcid.org/0000-0002-8414-8453"
+  - family-names: "Iqbal"
+    given-names: "Muhammad Shahid"
+    affiliation: "Department of Space Science, Institute of Space Technology, Islamabad, Pakistan"
+    email: "shahid.iqbal@grel.ist.edu.pk"
+keywords:
+  - rainfall resilience
+  - long-term trends
+  - multi-criteria decision analysis
+  - TOPSIS
+  - value-at-risk
+  - climate-adaptation finance
+  - CRU TS
+  - GPCC
+  - Pakistan
+preferred-citation:
+  type: article
+  title: "From Rainfall Records to Resilience Decisions: A 125-Year District Rainfall-Risk Index to Prioritise Climate-Adaptation Finance in Pakistan (1901–2025)"
+  year: 2026
+  status: submitted
+  journal: "Environment Systems and Decisions"
+  authors:
+    - family-names: "Ali"
+      given-names: "Owais"
+      orcid: "https://orcid.org/0000-0002-8414-8453"
+    - family-names: "Iqbal"
+      given-names: "Muhammad Shahid"

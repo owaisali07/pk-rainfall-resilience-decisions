@@ -1,0 +1,16 @@
+,version
+python,3.12.7
+numpy,1.26.4
+pandas,2.2.2
+xarray,2023.6.0
+geopandas,1.0.1
+scipy,1.13.1
+matplotlib,3.9.2
+pymannkendall,1.4.3
+statsmodels,0.14.2
+libpysal,4.12.1
+esda,2.6.0
+pycwt,0.4.0b1.dev10+g3343016af.d20251028
+pyhomogeneity,installed (not used: fast exact implementations below)
+cartopy,0.26.0 (not required: maps drawn in EPSG:4326 with geopandas)
+run_utc,2026-12-01T07:45:12+00:00

@@ -1,0 +1,5 @@
+rule,share_to_high_risk_pct,pkr_per_high_risk_resident,var_covered_per_pkr
+TOPSIS priority,16.2828,37.1057,0.3048
+Population,18.7195,42.6584,0.2166
+Equal shares,20.4724,46.6532,0.2308
+Rain-fed area,7.6876,17.5188,0.5369

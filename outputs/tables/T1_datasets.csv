@@ -1,0 +1,9 @@
+Dataset,Variables,Resolution,Period,Reference
+CRU TS 4.10,"pre, stn","0.5°, monthly",1901–2025,Harris et al. (2020)
+GPCC Full Data v2022 + Monitoring v2022,"precip/p, numgauge/s","0.25° / 1°, monthly",1891–2020; 2021–2025,Schneider et al. (2014)
+CHIRPS v2.0; ERA5-Land; CPC Unified; IMERG V07,precipitation,"0.05°/0.1°/0.5°/0.1°, daily",1981/2000–2025,Funk et al. (2015); Muñoz-Sabater et al. (2021); Chen et al. (2008); Huffman et al. (2023)
+GHCN-Daily,station precipitation,"point, daily",6 stations,Menne et al. (2012)
+NEX-GDDP-CMIP6,pr,"0.25°, daily",1985–2014; 2041–2070,Thrasher et al. (2022)
+ERSSTv5 Niño-3.4; DMI; PDO; AMO,climate indices,monthly,1901–2025 (AMO to 2022),NOAA PSL / CPC
+Census 2023; Agricultural Census 2024; MPI 2016; RWI,exposure and vulnerability,district,2015–2024,PBS; Chi et al. (2022)
+District wheat panel; wheat support price,"yield, area; PKR per 40 kg","district, annual",1982–2025; 2022–23,PBS/CRS; PDS 2024 Table 21.12

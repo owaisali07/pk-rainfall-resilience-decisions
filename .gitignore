@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/cache/
+outputs_dev/
+data_raw/
+*.nc
+*.nc.gz
+.DS_Store
+Thumbs.db

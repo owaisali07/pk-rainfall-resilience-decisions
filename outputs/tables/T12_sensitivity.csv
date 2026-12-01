@@ -1,0 +1,8 @@
+test,spearman_RRI_P3,dRRI_sign_agreement_pct,value
+sub-period boundaries -5 yr,0.982,80.625,
+sub-period boundaries +5 yr,0.967,75.0,
+gauge screening: significant annual trends 1901-2025 (all vs supported),,,112 vs 105
+MMK vs TFPW significance agreement (%),,,96.6
+"RRI equal vs PCA weights (Spearman, 2001-2025)",,,0.99
+TOPSIS entropy vs equal weights (Spearman),,,0.795
+TOPSIS entropy vs PCA weights (Spearman),,,0.338

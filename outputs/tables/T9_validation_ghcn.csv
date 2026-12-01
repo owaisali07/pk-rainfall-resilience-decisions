@@ -1,0 +1,7 @@
+station,name,adm2_pcode,district,province,years,n_years,r,rel_bias_pct,sen_station,sen_district,sign_agree
+PK008020100,SKARDU,PK307,Skardu,Gilgit Baltistan,1901-1944,43,0.428,110.275,0.487,0.243,True
+PK008060100,SAKARDU   OBSY,PK307,Skardu,Gilgit Baltistan,1901-1944,44,0.386,74.181,-0.977,0.26,False
+PK008100200,MIRPUR,PK106,Mirpur,Azad Kashmir,1901-1946,45,0.665,26.051,-1.181,-1.757,True
+PK008109900,KOTLI,PK105,Kotli,Azad Kashmir,1901-1946,46,0.498,-19.223,0.538,-1.682,False
+PK008109901,BHIMBER,PK102,Bhimber,Azad Kashmir,1901-1946,45,0.524,13.485,-1.413,-2.259,True
+PK008119901,MUZAFFARBAD,PK107,Muzaffarabad,Azad Kashmir,1912-1946,34,0.237,-51.056,0.062,-0.174,False

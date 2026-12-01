@@ -1,0 +1,30 @@
+{
+ "H1": [
+  "partly supported",
+  "109 of 160 districts change the sign of the annual Sen slope between consecutive sub-periods; 112 districts have a significant 1901–2025 trend (FDR q ≤ 0.10)."
+ ],
+ "H2": [
+  "supported",
+  "mean RRI 2001–2025: north-east (AJK, Islamabad, KP) 0.912 vs south/south-west (Sindh, Balochistan) 0.516; 49 of 49 low–low LISA districts lie in Sindh or Balochistan."
+ ],
+ "H3": [
+  "partly supported",
+  "CV higher in 2001–2025 than in 1951–2000 in 87 districts and PCI higher in 43 districts (of 160)."
+ ],
+ "H4": [
+  "supported",
+  "restricting to gauge-supported years changes the significance of the 1901–2025 annual trend in 21 districts (112 vs 105 significant trends)."
+ ],
+ "H5": [
+  "not supported",
+  "Niño-3.4 coherence with JJAS rainfall is significant over 7% (Sindh) and 8% (Punjab) of the 2–8-year band; strongest overall: JJAS Balochistan vs AMO: 14% of 2-8-yr plane significant (r = 0.091)."
+ ],
+ "H6": [
+  "partly supported",
+  "share of budget reaching high-risk districts: TOPSIS 16.3%, population 18.7%, equal 20.5%, rain-fed area 7.7%; VaR covered per PKR: TOPSIS 0.305 vs population 0.217."
+ ],
+ "H7": [
+  "supported",
+  "the top 20% of districts hold 89.4% of the rain-fed wheat VaR95 (n = 101 districts with data)."
+ ]
+}
