@@ -39,7 +39,7 @@ outputs/hypothesis_verdicts.json   verdicts for hypotheses H1–H7 with the evid
 outputs/tables/                    all tables (CSV)
 outputs/district_results/          per-district results: seasonal totals for all datasets (parquet), trends,
                                    gauge support, homogeneity, RRI, LISA, decision priority, value-at-risk, future outlook
-outputs/figures/                   Figures 1–8 and S1–S7 (600 dpi PNG and vector PDF)
+outputs/figures/                   Figures (600 dpi PNG and vector PDF); manuscript numbering in docs/figure_numbering.md
 data/                              DOWNLOAD_LOG.csv (source URLs, SHA256, access dates), DATA_AUDIT.csv, wheat_prices_official.csv
 docs/Methodology_Compliance.md     each methodology step → notebook section → output file; documented deviations
 ```

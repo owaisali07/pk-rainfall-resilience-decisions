@@ -9,7 +9,7 @@ from matplotlib.patches import FancyBboxPatch, Polygon
 
 OUT = r'D:/Papers/Paper 18/methodology_flowchart.png'
 plt.rcParams['font.family'] = 'Arial'
-fig = plt.figure(figsize=(7.4, 9.9), dpi=400)
+fig = plt.figure(figsize=(7.4, 9.9), dpi=600)
 ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 100); ax.set_ylim(136, 0); ax.axis('off')
 INK = '#1f1f1f'
 COL = dict(inp=('#e3eef9', '#2f6aa6'), proc=('#fdf1dc', '#c8862a'), dec=('#fbe3e3', '#b8383b'),
@@ -46,8 +46,9 @@ def label(x, y, t, **kw):
 
 
 A, B, W = 26, 74, 45
-ax.text(50, 2.5, '125 years of rainfall across Pakistan\u2019s 160 districts (1901\u20132025)', ha='center', fontsize=9.8,
-        fontweight='bold', color='#333')
+if '--title' in sys.argv:   # journal artwork rules: no titles inside figures (title only for the IEEE design document)
+    ax.text(50, 2.5, '125 years of rainfall across Pakistan\u2019s 160 districts (1901\u20132025)', ha='center', fontsize=9.8,
+            fontweight='bold', color='#333')
 ax.text(A, 7, 'Data and quality control', ha='center', fontsize=8.8, fontweight='bold', color='#555')
 ax.text(B, 7, 'Trend, variability and resilience', ha='center', fontsize=8.8, fontweight='bold', color='#555')
 
@@ -106,5 +107,5 @@ if '--mono' in sys.argv:  # black-and-white variant for IEEE-style documents
         elif isinstance(a, (FancyBboxPatch, Polygon)):
             a.set_facecolor(GRAY.get(to_hex(a.get_facecolor()), '#ffffff')); a.set_edgecolor('black')
     OUT = OUT.replace('.png', '_bw.png')
-fig.savefig(OUT, dpi=400, facecolor='white', bbox_inches='tight', pad_inches=0.05)
+fig.savefig(OUT, dpi=600, facecolor='white', bbox_inches='tight', pad_inches=0.05)
 print('saved', OUT)

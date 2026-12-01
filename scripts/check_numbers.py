@@ -46,10 +46,12 @@ d = docx.Document(DOC)
 paras = [p.text for p in d.paragraphs]
 # exclude reference list and statements (DOIs, volumes, URLs)
 cut = next((i for i, t in enumerate(paras) if t.strip() == 'References'), len(paras))
-text = '\n'.join(t for t in paras[:cut] if not re.match(r'^\d+(\.\d+)?\s+[A-Z]', t))   # drop numbered section headings
+start = next((i for i, t in enumerate(paras) if t.strip() == 'Abstract'), 0)   # title page holds author metadata, not results
+text = '\n'.join(t for t in paras[start:cut] if not re.match(r'^\d+(\.\d+)?\s+[A-Z]', t))   # drop numbered section headings
 text = re.sub(r'\[[^\]]*\]', ' ', text)                                                 # drop [placeholders]
 text = re.sub(r'SSP\d-\d\.\d', ' ', text)                                               # scenario labels
 text = re.sub(r'https?://\S+', ' ', text)
+text = re.sub(r'\b(?:Python|Matplotlib) \d+(?:\.\d+)?', ' ', text)                     # software versions
 text = re.sub(r'\([A-Z][^()]*?\d{4}[a-z]?(?:;[^()]*?\d{4}[a-z]?)*\)', ' ', text)   # author-year citations
 rows = []
 for m in re.finditer(r'(?<![A-Za-z\d.])\d{1,3}(?:,\d{3})+(?:\.\d+)?|(?<![A-Za-z\d.])\d+(?:\.\d+)?', text):
